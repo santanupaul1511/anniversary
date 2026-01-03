@@ -1,1 +1,165 @@
-# anniversary
+#ANNIVERSARY
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Happy 1 year anniversary My LovE 💕</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Floating Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1 class="typewriter" id="typewriter">Happy Birthday, Baby! 💕</h1>
+            <p class="subtitle fade-in">Today is all about celebrating you and the joy you bring to my life</p>
+            <div class="floating-hearts">
+                <div class="heart">❤️</div>
+                <div class="heart">💖</div>
+                <div class="heart">💕</div>
+                <div class="heart">💗</div>
+                <div class="heart">❤️</div>
+            </div>
+            <button class="cta-button" onclick="scrollToSection('gallery')">
+                Start the Celebration 🎉
+            </button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Beautiful Memories</h2>
+            <div class="gallery-grid">
+                <div class="photo-card" data-aos="fade-up" data-delay="100">
+                    <div class="photo-container">
+                        <img width="2560" height="1440" alt="Gwen" src="https://github.com/user-attachments/assets/03fb0204-aba4-44dc-8665-4e301a096201" />
+
+                            alt="Beautiful moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">You’re my favorite place to be</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="200" 
+
+                        <img width="2560" height="1440" alt="Gwen" src="https://github.com/user-attachments/assets/dfd9f28f-00a9-44e3-9bce-bde2765d1afa" />
+
+                            alt="Sweet memory">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">With you, everything feels right</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="300">
+                    <div class="photo-container">
+                        <img width="2560" height="1440" alt="Gwen" src="https://github.com/user-attachments/assets/14e9d650-e7b5-426e-b12b-f9d8f764e99f" />
+
+                            alt="Happy times">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">You’re the reason my days smile</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="400">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/9a/fa/c4/9afac4cc3949256a10a49bdbeca0822b.jpg"
+                            alt="Love moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">My heart chose you, every single time</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="500">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/06/2a/59/062a592d988ef44d9dd7fca10b063080.jpg"
+                            alt="Beautiful day">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">Life is better because you’re in it</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-card" data-aos="fade-up" data-delay="600">
+                    <div class="photo-container">
+                        <img src="https://i.pinimg.com/736x/53/74/89/537489d07f4381e6d353656e017e794e.jpg"
+                            alt="Romantic moment">
+                        <div class="photo-overlay">
+                            <div class="photo-caption">You’re not just my love, you’re my peace</div>
+                            <button class="like-btn" onclick="toggleLike(this)">
+                                <span class="heart-icon">🤍</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Birthday Message Section -->
+    <section class="message-section" id="message">
+        <div class="container">
+            <div class="message-card">
+                <h2 class="message-title">A Special Message for You</h2>
+                <div class="message-content">
+                    <p class="message-text fade-in-text">
+                        Happy Birthday to the most beautiful soul in my life.
+You make my world brighter just by being in it.
+Every smile of yours feels like a gift meant just for me.
+Thank you for loving me, supporting me, and understanding me.
+
+                    </p>
+                    <p class="message-text fade-in-text">
+                        With you, every moment becomes special and meaningful.
+I wish you endless happiness, success, and peace today and always.I’m grateful every day that I get to call you mine.
+
+                    </p>
+                    <p class="message-signature fade-in-text">
+                        Happy Birthday, my love! Here's to many more years of laughter, love, and beautiful memories
+                        together. 💕
+                    </p>
+                </div>
+                <div class="message-hearts">
+                    <span class="heart-animation">💖</span>
+                    <span class="heart-animation">💕</span>
+                    <span class="heart-animation">💗</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
